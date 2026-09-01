@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watt & Wire — Interior Electrical Works</title>
+<meta name="description" content="Watt & Wire designs and installs wiring, switchboards, lighting and home automation for interiors. Free site visit and quote.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-left">
+      <a href="mailto:hello@wattandwire.example">hello@wattandwire.example</a>
+      <a href="tel:+919845012345">+91 98450 12345</a>
+      <span>Mon&ndash;Sat, 9:30am&ndash;7pm</span>
+    </div>
+    <div class="topbar-right">
+      <a href="gallery.html">Portfolio</a>
+      <a href="contact.html">Book Free Site Visit</a>
+    </div>
+  </div>
+</div>
+ 
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Watt<span class="spark">&</span>Wire</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Portfolio</a>
+      <div class="nav-item-drop">
+        <span>Services</span>
+        <div class="mega-dropdown">
+          <a href="services.html#wiring">Wiring &amp; Conduiting</a>
+          <a href="services.html#switchboards">Switchboards &amp; DB</a>
+          <a href="services.html#lighting">Lighting Design</a>
+          <a href="services.html#automation">Home Automation</a>
+          <a href="services.html#audit">Safety Audit</a>
+          <a href="services.html">All Services</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+ 
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Interior Electrical Contractors · Est. 2011</p>
+      <h1>Wiring that disappears.<br>Lighting that <span>doesn't.</span></h1>
+      <p class="lede">We plan, wire and commission every electrical point inside your home or office — concealed conduiting, modular switchboards, lighting design and automation — coordinated with your interior design, not bolted on after.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Book a free site visit</a>
+        <a href="gallery.html" class="btn btn-ghost">See finished projects</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>1,240+</b><span>Homes wired</span></div>
+        <div class="stat"><b>13 yrs</b><span>In operation</span></div>
+        <div class="stat"><b>4.9/5</b><span>Client rating</span></div>
+        <div class="stat"><b>5 yr</b><span>Workmanship warranty</span></div>
+      </div>
+    </div>
+ 
+    <div class="demo-panel">
+      <div class="demo-label"><span>Live Demo</span><span>DB-01 · Try the switches</span></div>
+      <div class="demo-room">
+        <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a room with four lights that can be toggled">
+          <rect x="0" y="0" width="400" height="220" rx="6" fill="#14171D"/>
+          <rect x="20" y="150" width="360" height="4" fill="#20242C"/>
+          <!-- Bulb 1 -->
+          <g class="bulb" id="bulb-1">
+            <circle class="glow" cx="80" cy="60" r="34" fill="#FFB627" opacity="0" filter="blur(6px)"/>
+            <circle class="base" cx="80" cy="60" r="4" fill="#2b3038"/>
+            <path class="filament" d="M80 60 v34" stroke="#3a3f48" stroke-width="2"/>
+            <circle class="filament" cx="80" cy="98" r="10" fill="#3a3f48"/>
+          </g>
+          <!-- Bulb 2 -->
+          <g class="bulb" id="bulb-2">
+            <circle class="glow" cx="160" cy="45" r="30" fill="#FFB627" opacity="0" filter="blur(6px)"/>
+            <circle class="base" cx="160" cy="45" r="4" fill="#2b3038"/>
+            <path class="filament" d="M160 45 v34" stroke="#3a3f48" stroke-width="2"/>
+            <circle class="filament" cx="160" cy="83" r="9" fill="#3a3f48"/>
+          </g>
+          <!-- Bulb 3 (wall lamp) -->
+          <g class="bulb" id="bulb-3">
+            <circle class="glow" cx="260" cy="70" r="32" fill="#FFB627" opacity="0" filter="blur(6px)"/>
+            <rect class="base" x="248" y="55" width="24" height="10" rx="2" fill="#2b3038"/>
+            <circle class="filament" cx="260" cy="80" r="9" fill="#3a3f48"/>
+          </g>
+          <!-- Bulb 4 (spot strip) -->
+          <g class="bulb" id="bulb-4">
+            <rect class="glow" x="310" y="30" width="70" height="18" rx="9" fill="#FFB627" opacity="0" filter="blur(8px)"/>
+            <rect class="base" x="316" y="34" width="58" height="6" rx="3" fill="#2b3038"/>
+            <rect class="filament" x="316" y="34" width="58" height="6" rx="3" fill="#3a3f48"/>
+          </g>
+          <!-- floor -->
+          <rect x="0" y="160" width="400" height="60" fill="#181B21"/>
+          <rect x="30" y="170" width="90" height="40" rx="3" fill="#20242C"/>
+          <rect x="150" y="180" width="120" height="30" rx="3" fill="#1c2027"/>
+        </svg>
+      </div>
+      <div class="switch-row">
+        <button class="switch" data-light="bulb-1">Ceiling A</button>
+        <button class="switch" data-light="bulb-2">Ceiling B</button>
+        <button class="switch" data-light="bulb-3">Wall Lamp</button>
+        <button class="switch" data-light="bulb-4">Cove Strip</button>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<div class="circuit-rail">
+  <svg viewBox="0 0 1200 64" preserveAspectRatio="none">
+    <path class="trace" d="M0,32 C150,32 150,10 300,10 C450,10 450,54 600,54 C750,54 750,20 900,20 C1050,20 1050,40 1200,40" />
+    <circle class="node" cx="150" cy="21" r="5"/>
+    <circle class="node" cx="450" cy="32" r="5"/>
+    <circle class="node" cx="750" cy="37" r="5"/>
+    <circle class="node" cx="1050" cy="30" r="5"/>
+    <circle class="pulse" cx="0" cy="32" r="4"/>
+  </svg>
+</div>
+ 
+<section class="trust-bar" aria-label="Why customers trust Watt & Wire">
+  <div class="trust-track">
+    <div class="trust-item"><b>13+</b> Years in operation</div>
+    <div class="trust-item"><b>36+</b> Certified electricians</div>
+    <div class="trust-item"><b>1,240+</b> Homes wired</div>
+    <div class="trust-item"><b>4</b> Service hubs in Bengaluru</div>
+    <div class="trust-item"><b>Easy</b> EMIs available</div>
+    <div class="trust-item"><b>Zero</b> hidden costs</div>
+    <div class="trust-item"><b>5+ Yr</b> workmanship warranty</div>
+    <div class="trust-item"><b>48-Hr</b> site visit turnaround</div>
+    <div class="trust-item"><b>13+</b> Years in operation</div>
+    <div class="trust-item"><b>36+</b> Certified electricians</div>
+    <div class="trust-item"><b>1,240+</b> Homes wired</div>
+    <div class="trust-item"><b>4</b> Service hubs in Bengaluru</div>
+    <div class="trust-item"><b>Easy</b> EMIs available</div>
+    <div class="trust-item"><b>Zero</b> hidden costs</div>
+    <div class="trust-item"><b>5+ Yr</b> workmanship warranty</div>
+    <div class="trust-item"><b>48-Hr</b> site visit turnaround</div>
+  </div>
+</section>
+ 
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Reviews</p>
+        <h2>What our customers say</h2>
+      </div>
+      <p class="lede"><p class="lede">
+Read what our customers have to say about our interior electrical services, including wiring, lighting, switchboard installation, and home automation.
+</p></p>
+    </div>
+   <div class="video-testi-track reveal">
+
+    <div class="video-testi">
+        <div class="thumb">
+            <img src="d:\kaviya\watt 1.webp" alt="Ananya R.">
+        </div>
+
+        <div class="vt-body">
+            <p>
+                "The team planned the switchboard layout perfectly before the interior work began. The installation was neat, safe, and completed on time. Highly recommended!"
+            </p>
+
+            <div class="vt-who">
+                <strong>Ananya R</strong><br>
+                Indiranagar, Bengaluru
+            </div>
+        </div>
+    </div>
+
+    <div class="video-testi">
+        <div class="thumb">
+            <img src="d:\wat4.jpg" alt="harini K.">
+        </div>
+
+        <div class="vt-body">
+            <p>
+                "Excellent workmanship and professional electricians. They upgraded our home's wiring and installed modular switches without disturbing our daily routine."
+            </p>
+
+            <div class="vt-who">
+                <strong>harini K</strong><br>
+                Jayanagar, Bengaluru
+            </div>
+        </div>
+    </div>
+
+    <div class="video-testi">
+        <div class="thumb">
+            <img src="d:\kaviya\wat 3.jpg" alt="Meerq .">
+        </div>
+
+        <div class="vt-body">
+            <p>
+                "The LED lighting and smart home automation transformed our living space. Everything was installed professionally and works perfectly."
+            </p>
+
+            <div class="vt-who">
+                <br><strong>Meera</strong><br>
+                Sarjapur Road, Bengaluru
+            </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+ 
+<section class="section" id="service-hubs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Where we work</p>
+        <h2>Four service hubs, 20+ neighbourhoods covered</h2>
+      </div>
+      <p class="lede">Our crews are based out of local hubs, so a site visit rarely means crossing the city.</p>
+    </div>
+    <div class="area-chips reveal">
+      <span>HSR Layout</span><span>Koramangala</span><span>Indiranagar</span><span>Jayanagar</span>
+      <span>JP Nagar</span><span>Whitefield</span><span>Marathahalli</span><span>Sarjapur Road</span>
+      <span>Bellandur</span><span>Electronic City</span><span>Hebbal</span><span>Yelahanka</span>
+    </div>
+    <div class="hub-grid reveal">
+      <div class="hub-card">
+        <h4>HSR Layout Hub</h4>
+        <p>4th Cross, 18th Cross Rd, Sector 3</p>
+        <p>Near Ratandeep Super Market</p>
+        <div class="hub-meta">Mon–Sat · 9:30am–7pm</div>
+      </div>
+      <div class="hub-card">
+        <h4>Whitefield Hub</h4>
+        <p>Brooke Bond First Cross, Whitefield Rd</p>
+        <p>Near Forum Mall</p>
+        <div class="hub-meta">Mon–Sat · 9:30am–7pm</div>
+      </div>
+      <div class="hub-card">
+        <h4>JP Nagar Hub</h4>
+        <p>15th Cross, 6th Phase, JP Nagar</p>
+        <p>Near Neemsi Restaurant</p>
+        <div class="hub-meta">Mon–Sat · 9:30am–7pm</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="journey">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Our growth</p>
+        <h2>From one electrician to four hubs</h2>
+      </div>
+    </div>
+    <div class="journey-scroll reveal">
+      <div class="journey-item"><div class="journey-year">2013</div><p>Founded as a two-person wiring crew taking on residential jobs in HSR Layout.</p></div>
+      <div class="journey-item"><div class="journey-year">2016</div><p>Crossed 200 homes wired; added a dedicated lighting design service.</p></div>
+      <div class="journey-item"><div class="journey-year">2019</div><p>Opened the Whitefield hub and introduced home automation installs.</p></div>
+      <div class="journey-item"><div class="journey-year">2021</div><p>Crossed 700 homes wired despite pandemic-year site restrictions.</p></div>
+      <div class="journey-item"><div class="journey-year">2023</div><p>Opened JP Nagar hub; started offering full safety audits for older homes.</p></div>
+      <div class="journey-item"><div class="journey-year">2026</div><p>1,240+ homes wired across four Bengaluru service hubs.</p></div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="promises">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Our promise</p>
+        <h2>Four things we don't compromise on</h2>
+      </div>
+    </div>
+    <div class="promise-grid reveal">
+      <div class="promise-card"><div class="glyph">⏱</div><h4>On-time completion</h4><p>Scheduled dates, tracked against the job — not a rough estimate.</p></div>
+      <div class="promise-card"><div class="glyph">🛡</div><h4>5+ year warranty</h4><p>Workmanship warranty on every wiring and panel installation.</p></div>
+      <div class="promise-card"><div class="glyph">💰</div><h4>No hidden costs</h4><p>Every wire, plate and breaker itemised before work starts.</p></div>
+      <div class="promise-card"><div class="glyph">📅</div><h4>Easy EMIs</h4><p>Flexible payment plans for full-home rewiring and automation jobs.</p></div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2>Five trades, one crew, zero handoff gaps</h2>
+      </div>
+      <p class="lede">Every interior electrical job on our site is planned as one continuous scope — from the first conduit to the last dimmer — so nothing gets lost between contractors.</p>
+    </div>
+ 
+    <div class="grid-3">
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=800&auto=format&fit=crop" alt="Electrician running concealed wiring conduits inside a wall">
+        <div class="card-body">
+          <span class="card-index">01</span>
+          <h3>Wiring & Conduiting</h3>
+          <p>Concealed copper wiring, PVC/MS conduiting and load-calculated circuits, laid out before your false ceiling and walls close up.</p>
+          <div class="card-tags"><span class="tag">ISI Copper</span><span class="tag">Fire-safe</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=800&auto=format&fit=crop" alt="Modular electrical switchboard installed on an interior wall">
+        <div class="card-body">
+          <span class="card-index">02</span>
+          <h3>Modular Switches & DBs</h3>
+          <p>Modular switch plates, MCB distribution boards and RCCB protection sized to your actual room-by-room load, not guesswork.</p>
+          <div class="card-tags"><span class="tag">MCB / RCCB</span><span class="tag">Branded plates</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1524634126442-357e0eac3c14?q=80&w=800&auto=format&fit=crop" alt="Warm layered lighting design in a living room">
+        <div class="card-body">
+          <span class="card-index">03</span>
+          <h3>Lighting Design</h3>
+          <p>Layered lighting plans — ambient, task and accent — mapped to your furniture layout, with circuiting done to match at rough-in stage.</p>
+          <div class="card-tags"><span class="tag">Cove & profile</span><span class="tag">Dimmable</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="c:\Users\kaviy\Downloads\pexels-silverkblack-36730582.jpg" alt="Smart home automation panel and app control">
+        <div class="card-body">
+          <span class="card-index">04</span>
+          <h3>Home Automation</h3>
+          <p>App and voice-controlled switches, scene presets and curtain/AC integration — wired for automation from day one, not retrofitted.</p>
+          <div class="card-tags"><span class="tag">App control</span><span class="tag">Scene presets</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="c:\Users\kaviy\Downloads\pexels-prashik-narnaware-1004993-35154098.jpg" alt="Electrician testing an existing home wiring for safety">
+        <div class="card-body">
+          <span class="card-index">05</span>
+          <h3>Safety Audit & Rewiring</h3>
+          <p>Full-house earthing checks, load audits and rewiring for older homes — with a written report before any wall is opened.</p>
+          <div class="card-tags"><span class="tag">Earthing check</span><span class="tag">Written report</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="c:\Users\kaviy\Downloads\pexels-magda-ehlers-pexels-28942196.jpg" alt="Distribution board upgrade with labelled circuit breakers">
+        <div class="card-body">
+          <span class="card-index">06</span>
+          <h3>DB Upgrades & Labelling</h3>
+          <p>Clean, clearly labelled distribution boards with spare ways for future additions — so your electrician five years from now isn't guessing.</p>
+          <div class="card-tags"><span class="tag">Labelled circuits</span><span class="tag">Future-ready</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="center mt-lg reveal">
+      <a href="services.html" class="btn btn-ghost">View full service specs</a>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">How a project runs</p>
+        <h2>Five stages, in this exact order</h2>
+      </div>
+      <p class="lede">Skipping a stage is where most interior electrical work goes wrong. We don't let that happen.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-step"><span class="num">01</span><h4>Site visit & load study</h4><p>We measure the space and list every point you'll need, room by room.</p></div>
+      <div class="tl-step"><span class="num">02</span><h4>Drawing & quote</h4><p>A layout drawing and itemised quote, cross-checked against your interior plan.</p></div>
+      <div class="tl-step"><span class="num">03</span><h4>Concealed wiring</h4><p>Conduiting and wiring done before false ceilings and wall finishes go up.</p></div>
+      <div class="tl-step"><span class="num">04</span><h4>Fixtures & panel fit-out</h4><p>Switchboards, DBs, lights and automation devices installed and wired live.</p></div>
+      <div class="tl-step"><span class="num">05</span><h4>Testing & handover</h4><p>Load testing, earthing check, and a labelled circuit map handed to you.</p></div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="showcase">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+       <h2>Professional Electrical Installation</h2>
+
+<p class="lede"><br>
+        Watch our skilled electricians carrying out professional interior electrical installation,
+        wiring, switchboard fitting, and safety inspections with precision and quality workmanship.
+    </p>
+
+   <div class="video-block reveal">
+  <video controls poster="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg">
+    <source src="https://videos.pexels.com/video-files/36167827/15338269_3840_2160_23fps.mp4" type="video/mp4">
+   
+  </video>
+
+  <div class="video-caption">
+    <span>Professional Electrical Installation Process</span>
+    <span>HD Video</span>
+  </div>
+</div>
+    <p class="lede reveal" style="margin-top:16px;font-family:var(--mono);font-size:12px;color:var(--text-faint);"></p>
+  </div>
+</section>
+ 
+<section class="section" id="featured-projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Recent work</p>
+        <h2>Our featured projects</h2>
+      </div>
+      <a href="gallery.html" class="btn btn-ghost">See all projects</a>
+    </div>
+    <div class="grid-3 reveal">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=800&auto=format&fit=crop" alt="Modular switchboard project in HSR villa">
+        <div class="card-body"><h3>HSR Villa</h3><p style="color:var(--text-faint);font-family:var(--mono);font-size:12px;text-transform:uppercase;">Full rewiring · 4BHK</p></div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=800&auto=format&fit=crop" alt="Cove lighting project in Jayanagar apartment">
+        <div class="card-body"><h3>Jayanagar Apartment</h3><p style="color:var(--text-faint);font-family:var(--mono);font-size:12px;text-transform:uppercase;">Lighting design · 3BHK</p></div>
+      </div>
+      <div class="card">
+        <img src="c:\Users\kaviy\Downloads\pexels-silverkblack-36714259.jpg" alt="Home automation project in Sarjapur villa">
+        <div class="card-body"><h3>Sarjapur Villa</h3><p style="color:var(--text-faint);font-family:var(--mono);font-size:12px;text-transform:uppercase;">Automation · Villa</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="team-preview">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Who shows up</p>
+        <h2>Our top-notch electricians</h2>
+      </div>
+      <a href="about.html" class="btn btn-ghost">Meet the full team</a>
+    </div>
+    <div class="team-grid reveal">
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=500&auto=format&fit=crop" alt="Founder and lead electrician portrait">
+        <h4>Founder & Lead Electrician</h4>
+        <span>13 yrs experience</span>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=500&auto=format&fit=crop" alt="Lighting designer portrait">
+        <h4>Lighting Designer</h4>
+        <span>Layout & fixtures</span>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=500&auto=format&fit=crop" alt="Automation specialist portrait">
+        <h4>Automation Specialist</h4>
+        <span>Smart panel setup</span>
+      </div>
+      <div class="team-card">
+        <img src="c:\Users\kaviy\Downloads\pexels-cpkhanal-25020323.jpg" alt="Project coordinator portrait">
+        <h4>Project Coordinator</h4>
+        <span>Site scheduling</span>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="add-ons">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Also covered</p>
+        <h2>Every small add-on, quoted the same way</h2>
+      </div>
+    </div>
+    <div class="icon-grid reveal">
+      <div class="icon-tile"><div class="glyph">⏚</div><span>Earthing</span></div>
+      <div class="icon-tile"><div class="glyph">⚡</div><span>Surge Protection</span></div>
+      <div class="icon-tile"><div class="glyph">🌀</div><span>Fan & AC Points</span></div>
+      <div class="icon-tile"><div class="glyph">🔋</div><span>Inverter Wiring</span></div>
+      <div class="icon-tile"><div class="glyph">🔔</div><span>Doorbell / Intercom</span></div>
+      <div class="icon-tile"><div class="glyph">📷</div><span>CCTV Wiring</span></div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="awards">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Recognition</p>
+        <h2>Awards & recognition</h2>
+      </div>
+    </div>
+    <div class="award-row reveal">
+      <div class="award-item"><span class="yr">2024</span><div><h4>Trusted Electrical Contractor</h4><span>Bengaluru Trade Association</span></div></div>
+      <div class="award-item"><span class="yr">2022</span><div><h4>Safety Compliance Excellence</h4><span>State Electrical Inspectorate</span></div></div>
+      <div class="award-item"><span class="yr">2019</span><div><h4>Best Emerging Contractor</h4><span>Karnataka Builders' Forum</span></div></div>
+    </div>
+  </div>
+</section>
+ 
+<section class="section" id="faq-preview" style="border-bottom:none;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Quick answers</p>
+        <h2>Before you call</h2>
+      </div>
+      <a href="contact.html#faq" class="btn btn-ghost">See all FAQs</a>
+    </div>
+    <div class="reveal" style="max-width:780px;">
+      <div class="accordion-item open">
+        <button aria-expanded="true">How soon can you visit my site?<span class="icon">+</span></button>
+        <div class="panel" style="max-height:200px;">
+          <div class="panel-inner">Usually within 48 hours of your request. For under-construction sites where timing matters, mention your target date and we'll prioritise accordingly.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button aria-expanded="false">Do you work directly with my interior designer?<span class="icon">+</span></button>
+        <div class="panel">
+          <div class="panel-inner">Yes — we coordinate wiring and switch layouts directly with your interior designer's furniture and false-ceiling plan to avoid rework later.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button aria-expanded="false">Is there a warranty on the work?<span class="icon">+</span></button>
+        <div class="panel">
+          <div class="panel-inner">All installation work carries a 5-year workmanship warranty, with manufacturer warranty registration help for fixtures and devices.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Next step</p>
+      <h2>Get a written quote before we touch a wall</h2>
+    </div>
+    <a href="contact.html" class="btn btn-primary">Book a free site visit</a>
+  </div>
+</section>
+ 
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo">Watt<span class="spark">&</span>Wire</a>
+        <p class="lede" style="margin-top:14px;font-size:14px;">Interior electrical design and installation — wiring, switchboards, lighting and automation, coordinated with your interior fit-out.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#wiring">Wiring & conduiting</a></li>
+          <li><a href="services.html#lighting">Lighting design</a></li>
+          <li><a href="services.html#automation">Home automation</a></li>
+          <li><a href="services.html#audit">Safety audits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Anushya@gmail.com</li>
+          <li>+91 98450 12345</li>
+          <li>4th Cross, HSR Layout, Bengaluru</li>
+          <li>Mon–Sat, 9:30am–7pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Watt & Wire Interior Electricals. All rights reserved.</span>
+      <span>License No. EL-KA-2011-0442</span>
+    </div>
+  </div>
+</footer>
+ 
+<script src="script.js"></script>
+</body>
+</html>
