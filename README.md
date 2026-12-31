@@ -2,7 +2,7 @@
 
 A multi-page responsive business website built for an interior electrical contracting company, featuring a filterable project gallery, animated UI details, and a validated contact form. Built as part of my internship.
 
-**[Live Demo](https://ubiquitous-swan-b0070c.netlify.app/)** 
+**[Live Demo](https://graceful-lebkuchen-9af0f3.netlify.app/)** 
 ## Pages
 
 - **Home** — landing page with hero section and service highlights
